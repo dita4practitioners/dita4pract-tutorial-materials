@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map keyscope="image">
+  <title>Aikido Graphics Key Definitions</title>
+  <keydef keys="yokomenuchi-01" href="yokomenuchi-01.jpg" format="jpg"/>
+  <keydef keys="munetsuki-kotegaeshi-01" href="munetsuki-kotegaeshi-01.jpg" format="jpg">
+    <topicmeta>
+      <linktext>This is linktext-defined image alt text.</linktext>
+    </topicmeta>
+  </keydef>
+  <keydef keys="katatedori-shihonage-01" href="katatedori-shihonage-01.jpg" format="jpg"/>
+  <keydef keys="shomenuchi-ikkyo-01" href="shomenuchi-ikkyo-01.jpg" format="jpg"/>
+  <keydef keys="shomenuchi-iriminage-01" href="shomenuchi-iriminage-01.jpg" format="jpg"/>
+</map>

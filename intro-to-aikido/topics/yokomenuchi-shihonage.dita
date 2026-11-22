@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="referenceId">
+  <title>Yokomenuchi shihonage</title>
+  <shortdesc>Four direction throw (<term>shihonage</term>) for strike to the side of the head
+    (<term>yokomenuchi</term>) attack.</shortdesc>
+  <refbody>
+    <section spectitle="Description">
+      <p><term>Omote</term>: Uke strikes toward the near side of Nage's head. Nage steps off
+        the line of attack toward Uke's striking side and meets the strike with both hands, the
+        leading hand at Uke's wrist and the trailing hand at Uke's elbow, blending with the
+        strike rather than stopping it. Nage follows the strike down, sliding his elbow hand
+        down to join the wrist hand so that both hands hold Uke's wrist, much as he would hold
+        a sword. Nage steps across Uke's front, raising Uke's arm above Nage's head. Nage lowers
+        his hips to slide under Uke's raised arm, locking Uke's held arm against Nage's
+        shoulder. Nage performs a <term>tenkai</term> away from Uke, bending Uke's wrist down
+        toward the ground along the direction of Uke's spine. Nage performs a
+          <term>tsugiashi</term> and throws Uke's wrist down (not away), forcing Uke into a
+        backward roll.</p>
+    </section>
+    <section spectitle="Diagram">
+      <fig>
+        <image keyref="image.yokomenuchi-01">
+          <alt>Yokomenuchi strike to the side of the head. Nage is beginning to raise his hands
+            to block the strike as he steps off the line of attack.</alt>
+        </image>
+      </fig>
+    </section>
+    <section spectitle="Video">
+      <p>No video available.</p>
+    </section>
+  </refbody>
+</reference>

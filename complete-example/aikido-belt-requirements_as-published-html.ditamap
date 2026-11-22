@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map keyscope="belt-requirements">
+  <title>As-Published keydefs for Aikido Belt Requirements for HTML</title>
+  <!-- NOTE: Key, file name, and path differ from the tutorial's snippet
+       (keys="ryoku-requirements", href="aikido-belt-requirements/topics/rokyu-belt-requirements.html").
+       This href assumes both publications are generated to sibling output directories
+       named after their root maps, e.g. out/intro-to-aikido/ and out/aikido-belt-requirements/. -->
+  <keydef keys="rokyu-requirements"
+          scope="external"
+          format="html"
+          href="../../../aikido-belt-requirements/intro-to-aikido/topics/rokyu-requirements.html"
+  >
+    <topicmeta>
+      <navtitle>Rokyu (6th Kyu) Requirements</navtitle>
+    </topicmeta>
+  </keydef>
+</map>

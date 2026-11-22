@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookmap PUBLIC "-//OASIS//DTD DITA BookMap//EN" "bookmap.dtd">
+<bookmap>
+    <title>Introduction to Aikido</title>
+    <!-- NOTE: The tutorial puts this bookmap in a new aikido-introduction-book/ directory and keeps only
+         two maprefs, one of them to common/techniques/aikido-technique-resources.ditamap. That breaks every
+         relative href and bypasses the "common" key scope. Here the bookmap is kept with the other root
+         maps and all the maprefs from intro-to-aikido.ditamap are carried over. -->
+    <bookmeta>
+      <prodinfo>
+        <prodname>Aikido</prodname>
+        <vrmlist>
+          <vrm version="1"
+            release="0"
+          />
+        </vrmlist>
+      </prodinfo>
+    </bookmeta>
+    <frontmatter>
+      <mapref href="intro-to-aikido/topics/aikido-master-glossary-keydefs.ditamap"/>
+      <mapref href="intro-to-aikido/topics/graphics/aikido-graphics-keydefs.ditamap"/>
+      <mapref href="common/common-components.ditamap" keyscope="common"/>
+      <mapref keyscope="belt-requirements"
+              deliveryTarget="html"
+              href="aikido-belt-requirements_as-published-html.ditamap"
+      />
+      <mapref keyscope="belt-requirements"
+              scope="peer"
+              href="aikido-belt-requirements.ditamap"
+      />
+      <booklists>
+        <toc/>
+      </booklists>
+    </frontmatter>
+    <chapter keys="chapter-intro" href="intro-to-aikido/topics/chapter-intro.dita">
+        <!-- NOTE: @copy-to and @chunk from Step 7 removed. With them in place the expert branch
+             goes to a generated Chunk*.html file and adding dvrResourceSuffix makes
+             OT 3.7.4 fail with a NullPointerException ("hrefFileInfo" is null). -->
+        <topichead
+            collection-type="sequence">
+            <topicmeta>
+                <navtitle>Aikido 
+               <ph audience="beginner">Beginner</ph>
+               <ph audience="expert">Expert</ph>
+               Techniques</navtitle>
+            </topicmeta>
+            <ditavalref href="ditavals/audience-beginner.ditaval">
+                <ditavalmeta>
+                    <dvrResourceSuffix>-beg</dvrResourceSuffix>
+                    <dvrKeyscopePrefix>beginner</dvrKeyscopePrefix>
+                </ditavalmeta>
+            </ditavalref>
+            <ditavalref href="ditavals/audience-expert.ditaval">
+                <ditavalmeta>
+                    <dvrResourceSuffix>-exp</dvrResourceSuffix>
+                    <dvrKeyscopePrefix>expert</dvrKeyscopePrefix>
+                </ditavalmeta>
+            </ditavalref>
+            <topicref keys="munetsuki-kotegaeshi" 
+                href="intro-to-aikido/topics/munetsuki-kotegaeshi.dita"/>
+            <topicref keys="shomenuchi-ikkyo" 
+                href="intro-to-aikido/topics/shomenuchi-ikkyo.dita"/>
+            <topicref keys="shomenuchi-iriminage" 
+                href="intro-to-aikido/topics/shomenuchi-iriminage.dita"/>
+            <topicref keys="katatedori-shihonage"
+                href="intro-to-aikido/topics/katatedori-shihonage.dita"/>
+            <topicref keys="yokomenuchi-shihonage" 
+                href="intro-to-aikido/topics/yokomenuchi-shihonage.dita"/>   
+        </topichead>
+        <topichead>
+            <topicmeta>
+                <navtitle>Glossary of Aikido Terms</navtitle>
+            </topicmeta>
+            <topichead>
+                <topicmeta>
+                    <navtitle>T</navtitle>
+                </topicmeta>
+                <topicref
+                    keys="tenkai"
+                    keyref="gloss-tenkai"/>
+                <topicref
+                    keys="tenkan"
+                    keyref="gloss-tenkan"/>
+            </topichead>
+        </topichead>
+    </chapter>
+  <reltable title="Exam requirements to techniques">
+    <relheader>
+      <relcolspec type="topic">
+        <topichead>
+          <topicmeta>
+            <navtitle>Belt Examination Requirements</navtitle>
+          </topicmeta>
+        </topichead>
+      </relcolspec>
+      <relcolspec type="topic">
+        <topichead>
+          <topicmeta>
+            <navtitle>Technique Descriptions</navtitle>
+          </topicmeta>
+        </topichead>
+      </relcolspec>
+    </relheader>
+    <relrow>
+      <relcell>
+        <topicref keyref="belt-requirements.rokyu-requirements"/>
+      </relcell>
+      <relcell>
+        <topicref keyref="expert.munetsuki-kotegaeshi"/>
+        <topicref keyref="expert.shomenuchi-iriminage"/>
+        <topicref keyref="expert.shomenuchi-ikkyo"/>
+        <topicref keyref="expert.katatedori-shihonage"/>
+        <topicref keyref="expert.yokomenuchi-shihonage"/>
+      </relcell>
+    </relrow>
+  </reltable>
+</bookmap>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title>Aikido Master Glossary Keydefs</title>
+  <topicgroup>
+    <keydef
+      href="gloss-tenkan.dita"
+      keys="gloss-tenkan"/>
+    <keydef
+      href="gloss-tenkai.dita"
+      keys="gloss-tenkai"/>
+  </topicgroup>
+</map>

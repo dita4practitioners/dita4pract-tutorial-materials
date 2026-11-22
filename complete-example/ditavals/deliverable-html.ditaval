@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<val>
+  <!-- Include HTML for HTML deliverables -->
+  <prop action="exclude" att="deliveryTarget"/>
+  <prop action="include" att="deliveryTarget" val="html"/>
+</val>

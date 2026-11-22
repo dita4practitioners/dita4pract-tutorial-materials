@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="referenceId">
+  <title>Yokomenuchi shihonage</title>
+  <shortdesc>Four direction throw (<term>shihonage</term>) in response to strike to the side of
+    the head (<term>yokomenuchi</term>).</shortdesc>
+  <refbody>
+    <section spectitle="Description">
+      <p>May be performed <term>omote</term> or <term>ura</term>.</p>
+      <p><term>Omote</term>: <ph conkeyref="common.res-technique-comps/yokomenuchi"/>. <ph audience="beginner"
+  conkeyref="common.res-technique-comps/shihonage"/> <ph audience="expert" conkeyref="common.res-technique-comps/shihonage-expert"/><!-- NOTE: @audience on the referencing ph elements is not in the tutorial; without it filtering gives DOTX010E. --></p>
+    </section>
+    <section spectitle="Diagram">
+      <fig>
+        <image keyref="image.yokomenuchi-01">
+          <alt>Yokomenuchi strike to the side of the head. Nage is beginning to raise his hands to
+            block the strike as he steps off the line of attack to avoid the strike.</alt>
+        </image>
+      </fig>
+    </section>
+    <section spectitle="Video">
+      <p>No video available.</p>
+    </section>
+  </refbody>
+</reference>

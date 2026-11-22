@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="referenceId">
+  <title>Katatedori shihonage</title>
+  <shortdesc>Four direction throw (<term>shihonage</term>) from opposite hand grab
+    (<term>katatedori</term>) attack.</shortdesc>
+  <refbody>
+    <section spectitle="Description">
+      <p><term>Omote</term>: Uke grabs Nage's opposite hand. Nage grabs Uke's wrist with the
+        arm of the grabbed hand. As Nage steps across Uke's front, he grabs Uke's arm with his
+        other hand just above the wrist, holding the arm much as he would hold a sword, twisting
+        the arm slightly toward Nage's body (that is, rotating away from Nage's direction of
+        forward movement). Nage takes another forward step with his back foot, raising Uke's arm
+        above Nage's head. Nage lowers his hips to slide under Uke's raised arm, locking Uke's
+        held arm against Nage's shoulder. Nage performs a <term>tenkai</term> away from Uke,
+        bending Uke's wrist down toward the ground along the direction of Uke's spine. Nage
+        performs a <term>tsugiashi</term> and throws Uke's wrist down (not away), forcing Uke
+        into a backward roll.</p>
+    </section>
+    <section spectitle="Diagram">
+      <fig>
+        <image keyref="image.katatedori-shihonage-01">
+          <alt>Katatedori shihonage omote, where Nage has grabbed Uke's arm above the wrist and
+            is making his initial step across the front of Uke's body.</alt>
+        </image>
+      </fig>
+    </section>
+    <section spectitle="Video">
+      <p>No video available.</p>
+    </section>
+  </refbody>
+</reference>

@@ -10,6 +10,42 @@ You can use these branches and tags to check out the repository to any point in 
 
 The head commit on the main branch reflects the final state of the tutorial.
 
+## Starter files for the authoring tutorial
+
+The directories at the root of this project mirror the tutorial's `pubs` directory. Copy
+each file to the same relative location under your own `pubs` directory.
+
+| Path | Tutorial step | Notes |
+|---|---|---|
+| `intro-to-aikido/topics/graphics/*.jpg` | Step 5 and later | Graphics for the technique topics. |
+| `ditavals/icons/beginner-icon-01.gif`, `expert-icon-01.gif` | Step 17 | Icons for flagging. |
+| `intro-to-aikido/topics/katatedori-shihonage.dita` | Step 14 | Starting version of the topic, before any content references. |
+| `intro-to-aikido/topics/yokomenuchi-shihonage.dita` | Step 15 | Starting version of the topic, before any content references. |
+| `complete-example/` | End of tutorial | A complete `pubs` directory as it stands after the Epilogue. |
+
+The two starter topics use image key references in the `image` key scope set up in
+Step 13.a. Add these key definitions to
+`intro-to-aikido/topics/graphics/aikido-graphics-keydefs.ditamap`:
+
+```xml
+<keydef keys="katatedori-shihonage-01" href="katatedori-shihonage-01.jpg" format="jpg"/>
+<keydef keys="yokomenuchi-01" href="yokomenuchi-01.jpg" format="jpg"/>
+```
+
+Add a topic reference to `yokomenuchi-shihonage.dita` to the "Aikido Techniques" topic
+head in `intro-to-aikido.ditamap` so that it is included in the generated output.
+
+In `complete-example/`, all the attack and throw text the technique topics have in common
+is factored out into reusable phrases in
+`common/techniques/topics/aikido-technique-descriptions.dita`. Build it from the
+`complete-example` directory, for example:
+
+```
+dita -f html5 -i intro-to-aikido.ditamap -o out/intro-to-aikido
+dita -f pdf -i aikido-introduction-book.ditamap -o out/aikido-introduction-book \
+  --filter=ditavals/deliverable-pdf.ditaval
+```
+
 ## Using git work trees to compare tutorial steps
 
 One interesting way to explore the tutorials is to use the git worktree feature (available since early 2020 versions of git) to check out different steps into separate directories, making it easy to compare two states in the tutorial.

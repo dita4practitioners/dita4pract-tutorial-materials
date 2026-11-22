@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title>Aikido Belt Examination Requirements</title>
+  <topicref
+    href="aikido-belt-requirements/topics/aikido-belt-requirements.dita">
+    <topicref keys="rokyu-requirements"
+      href="intro-to-aikido/topics/rokyu-requirements.dita"/>
+  </topicref>
+</map>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="referenceId">
+  <title>Shomenuchi iriminage</title>
+  <shortdesc>Entering throw (<term>iriminage</term>) for <term>Shomenuchi</term> attack.</shortdesc>
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>shomenuchi</keyword>
+        <keyword>iriminage</keyword>
+        <keyword>strike</keyword>
+        <keyword>throw</keyword>
+        <keyword>backward roll</keyword>
+        <indexterm>strikes
+           <indexterm>shomenuchi</indexterm></indexterm>
+        <indexterm>shomenuchi<indexterm>to
+          iriminage response</indexterm></indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <refbody>
+    <section spectitle="Description">
+<p>As <ph conkeyref="common.res-technique-comps/shomenuchi"/>, 
+nage slides in and lightly blocks uke's arm, at the same time placing his 
+other hand on uke's rear shoulder. Nage extends his blocking hand and 
+performs a <term>tenkan</term>, pulling slightly on uke's shoulder to 
+take his balance. As uke's rotational momentum carries him around, 
+nage performs a <term>tenkai</term>, pulls uke's shoulder in closer 
+to maintain connection, and raises his blocking hand up and over uke's 
+head, leading his thumb down uke's spine, throwing uke into a backward roll. </p>
+    </section>
+    <section
+      spectitle="Diagram">
+      <fig>
+        <image
+          keyref="image.shomenuchi-iriminage-01">
+          <alt>Shomenuchi iriminage showing nage sweeping uke's arm as nage begins his tenkan.</alt>
+        </image>
+      </fig>
+    </section>
+    <section spectitle="Video">
+      <p>No video available.</p>
+    </section>
+  </refbody>
+</reference>
