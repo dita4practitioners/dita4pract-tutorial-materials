@@ -33,17 +33,11 @@
       </booklists>
     </frontmatter>
     <chapter keys="chapter-intro" href="intro-to-aikido/topics/chapter-intro.dita">
-        <!-- NOTE: @copy-to and @chunk from Step 7 removed. With them in place the expert branch
-             goes to a generated Chunk*.html file and adding dvrResourceSuffix makes
-             OT 3.7.4 fail with a NullPointerException ("hrefFileInfo" is null). -->
-        <topichead
-            collection-type="sequence">
-            <topicmeta>
-                <navtitle>Aikido 
-               <ph audience="beginner">Beginner</ph>
-               <ph audience="expert">Expert</ph>
-               Techniques</navtitle>
-            </topicmeta>
+        <topicref href="intro-to-aikido/topics/aikido-techniques.dita" collection-type="sequence">
+            <!-- NOTE: The tutorial puts the conditional ph elements in a navtitle here. With a topicref to a
+                 title-only topic, OT ignores that navtitle unless locktitle="yes", and even then the page
+                 heading and parent links still say "Aikido Techniques". The conditional phrases are in the
+                 title of aikido-techniques.dita instead. -->
             <ditavalref href="ditavals/audience-beginner.ditaval">
                 <ditavalmeta>
                     <dvrResourceSuffix>-beg</dvrResourceSuffix>
@@ -66,7 +60,7 @@
                 href="intro-to-aikido/topics/katatedori-shihonage.dita"/>
             <topicref keys="yokomenuchi-shihonage" 
                 href="intro-to-aikido/topics/yokomenuchi-shihonage.dita"/>   
-        </topichead>
+        </topicref>
         <topichead>
             <topicmeta>
                 <navtitle>Glossary of Aikido Terms</navtitle>

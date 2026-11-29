@@ -32,8 +32,14 @@ Step 13.a. Add these key definitions to
 <keydef keys="yokomenuchi-01" href="yokomenuchi-01.jpg" format="jpg"/>
 ```
 
-Add a topic reference to `yokomenuchi-shihonage.dita` to the "Aikido Techniques" topic
-head in `intro-to-aikido.ditamap` so that it is included in the generated output.
+Add a topic reference to `yokomenuchi-shihonage.dita` as a child of the topic reference to
+`aikido-techniques.dita` in `intro-to-aikido.ditamap` so that it is included in the
+generated output.
+
+In `complete-example/`, the conditional "Beginner" and "Expert" phrases from Step 17.a are
+in the title of `intro-to-aikido/topics/aikido-techniques.dita`, not in a navigation title
+in the map. A navigation title on a topic reference to a topic that has its own title is
+ignored unless the topic reference has `locktitle="yes"`.
 
 In `complete-example/`, all the attack and throw text the technique topics have in common
 is factored out into reusable phrases in
